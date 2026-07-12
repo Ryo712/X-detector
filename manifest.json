@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "AI Ad Close Button Detector",
+  "version": "1.0",
+  "description": "Detects and highlights hidden or small ad close buttons on web pages.",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "all_frames": true,
+      "css": ["styles.css"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

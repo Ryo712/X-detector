@@ -1,0 +1,20 @@
+.ad-detector-highlight {
+  /* Highlight styles with !important to prevent overriding */
+  border: 4px solid #ff00ff !important;
+  box-shadow: 0 0 15px #ff00ff, inset 0 0 10px #ff00ff !important;
+  transform: scale(1.5) !important;
+  z-index: 2147483647 !important; /* Max 32-bit integer */
+  background-color: rgba(255, 0, 255, 0.2) !important;
+  border-radius: 4px !important;
+  transition: all 0.2s ease-in-out !important;
+  
+  /* Make sure it's visible even if it was hidden */
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+.ad-detector-highlight:hover {
+  background-color: rgba(255, 0, 255, 0.5) !important;
+  cursor: pointer !important;
+}
